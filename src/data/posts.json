@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "link": "https://www.radio-hannover.de",
+      "image": "/images/grenzwellen-43-26.jpg",
+      "copy": "Grenzwellen 43/26 featuring Boards of Canada, M83, Front Line Assembly, Room of Wires"
+    },
+    {
       "link": "https://radiohannover.stream09.radiohost.de/radiohannover-live_mp3-192",
       "image": "/images/Grenzwellen_21_10_26.jpg",
       "copy": "Grenzwellen 21_10_26 by Ecki Stieg, on Radio Hannover! - 9pm Central Europe Time"
