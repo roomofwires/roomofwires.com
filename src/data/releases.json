@@ -1,16 +1,11 @@
 {
-  "featured": [
-    {
-      "album_id": "944920825"
-    },
-    {
-      "album_id": "3314000485"
-    },
-    {
-      "album_id": "3624692019"
-    }
-  ],
   "albums": [
+    {
+      "link": "https://mahorka.bandcamp.com/album/unprocessed-battle-meat",
+      "image": "/images/ubm-sleeve.jpg",
+      "copy": "Unprocessed Battle Meat - 11 track LP",
+      "info": "Released as Cave Like Carving on Mahorka [mhrk521] - Dec 2026"
+    },
     {
       "link": "https://roomofwires.bandcamp.com/album/if-no-other-means-are-effective",
       "image": "/images/other_means_cover.jpg",

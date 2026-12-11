@@ -3,7 +3,6 @@ import Layout from "../layouts/Layout.astro";
 import NavBar from "../components/NavBar.astro";
 import Masthead from "../components/Masthead.astro";
 import Card from "../components/Card.astro";
-import Embed from "../components/Embed.astro";
 import Footer from "../components/Footer.astro";
 
 import releases from "../data/releases.json";
@@ -22,16 +21,6 @@ import releases from "../data/releases.json";
           title="RELEASES"
           tagline="The full audio story from ground zero"
         />
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4 pb-4">
-          <div class="flex items-center justify-center bg-black min-h-24">
-            <p class="text-clay brutal text-3xl">FEATURED</p>
-          </div>
-          {
-            releases.featured.map(({ album_id }) => (
-              <Embed album_id={album_id} />
-            ))
-          }
-        </div>
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 pb-4">
           <div class="flex items-center justify-center bg-black min-h-24">
             <p class="text-clay brutal text-3xl">ALBUMS</p>
